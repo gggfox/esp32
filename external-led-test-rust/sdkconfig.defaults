@@ -1,0 +1,6 @@
+# Rust often needs a bit more stack size for the main task
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8000
+
+# Use this to set FreeRTOS kernel tick frequency to 1000 Hz (100 Hz by default).
+# This allows to use `std::thread::sleep` with a precision of 1 ms.
+CONFIG_FREERTOS_HZ=1000
